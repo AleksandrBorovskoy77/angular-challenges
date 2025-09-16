@@ -1,9 +1,10 @@
 import { Teacher } from './teacher.model';
 
 export interface Student {
-  id: number;
-  firstName: string;
-  lastName: string;
-  mainTeacher: Teacher;
-  school: string;
+    id: number;
+    firstName: string;
+    lastName: string;
+    mainTeacher: Teacher;
+    school: string;
+    displayName: string;
 }

@@ -2,20 +2,20 @@ import { Injectable, signal } from '@angular/core';
 import { City } from '../model/city.model';
 
 @Injectable({
-  providedIn: 'root',
+    providedIn: 'root',
 })
 export class CityStore {
-  private cities = signal<City[]>([]);
+    public cities = signal<City[]>([]);
 
-  addAll(cities: City[]) {
-    this.cities.set(cities);
-  }
+    addAll(cities: City[]) {
+        this.cities.set(cities);
+    }
 
-  addOne(city: City) {
-    this.cities.set([...this.cities(), city]);
-  }
+    addOne(city: City) {
+        this.cities.set([...this.cities(), city]);
+    }
 
-  deleteOne(id: number) {
-    this.cities.set(this.cities().filter((s) => s.id !== id));
-  }
+    deleteOne(id: number) {
+        this.cities.set(this.cities().filter((s) => s.id !== id));
+    }
 }
